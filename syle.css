@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(247, 247, 248);
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.f{
+    background-color: white;
+    height: 400px;
+    width: 360px;
+    margin: 80px;
+    margin-left: 450px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(0, 1, 8);
+    
+    
+}
+.f h2{
+    margin-left: 70px;
+}
+.f label{
+    margin-left: 70px;
+    
+    
+}
+.f input{
+    height: 30px;
+    width: 300px;
+    margin-left: 3
+    0px;
+}
+.f button{
+    padding: 8px;
+    margin: 18px;
+    margin-left: 120px;
+    border-radius: 8px;
+    width: 85px;
+    border: none;
+    color: rgb(247, 247, 248);
+    background-color: black;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(55, 67, 232);
+}
+.f a{
+    margin-left: 120px;
+    font-size: 10px;
+    
+}
